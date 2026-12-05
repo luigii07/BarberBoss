@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/BarberBoss.API/BarberBoss.API.csproj" />
+    <Project Path="src/BarberBoss.Application/BarberBoss.Application.csproj" />
+    <Project Path="src/BarberBoss.Communication/BarberBoss.Communication.csproj" />
+    <Project Path="src/BarberBoss.Domain/BarberBoss.Domain.csproj" />
+    <Project Path="src/BarberBoss.Exception/BarberBoss.Exception.csproj" />
+    <Project Path="src/BarberBoss.Infrastructure/BarberBoss.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CommomUtilitiesTest/CommomUtilitiesTest.csproj" Id="238e4b2a-e31b-47d0-af06-300b6351bb49" />
+    <Project Path="tests/Unit.Tests/Validators.Tests.csproj" Id="b4dde479-cbb1-4f31-8ccc-f9b66bdc8156" />
+    <Project Path="tests/UseCases.Tests/UseCases.Tests.csproj" Id="e5f2828c-5fa6-4ee3-bd82-c20b52663879" />
+    <Project Path="tests/WebApi.Tests/WebApi.Tests.csproj" Id="bab8d454-183c-408b-b402-ddc3c9adfcf3" />
+  </Folder>
+</Solution>
